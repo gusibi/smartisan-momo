@@ -1,0 +1,316 @@
+# MomoIcon 可精简映射候选（已从真机已安装列表排除，共 268 + 15 条冗余）
+
+# 说明：精简只删 appfilter.xml 中的 <item> 映射行，PNG 图标资源保留，
+# 因此用作近似复用来源的 com.huawei.* / com.smartisan.* / com.meizu.* 图标不受影响。
+
+## A. Adobe AIR 老游戏（2010s Flash 时代的休闲游戏，基本已停服） (14)
+  air.au.com.metro.DumbWaysToDie
+  air.byss.mobi.instaweatherfree
+  air.com.adobe.pstouchphone
+  air.com.demute.taomix
+  air.com.pinpinteam.pyrojump
+  air.com.stateofplaygames.kamifree
+  air.com.tencent.qqfarmios
+  air.com.tencent.qqpasture
+  air.com.wuba.bangbang
+  air.e2applets.ironpants
+  air.gsmobile
+  air.pinpinteam.pyrojump
+  air.tv.douyu.android
+  air.ynfo.batteryrepair
+
+## B. 老厂商预装组件（索爱/Moto/HTC/LG/Nokia/ZTE/Philips） (28)
+  com.htc.album
+  com.htc.android.mail
+  com.htc.android.worldclock
+  com.htc.calendar
+  com.htc.camera
+  com.htc.contacts
+  com.htc.fm
+  com.htc.lucy
+  com.htc.music
+  com.htc.sense.mms
+  com.htc.soundrecorder
+  com.htc.task
+  com.htc.weather
+  com.htc.zero
+  com.motorola.fmradio
+  com.motorola.targetnotif
+  com.philips.air
+  com.sonyericsson.album
+  com.sonyericsson.android.camera
+  com.sonyericsson.android.socialphonebook
+  com.sonyericsson.conversations
+  com.sonyericsson.extras.liveware
+  com.sonyericsson.fmradio
+  com.sonyericsson.music
+  com.sonyericsson.organizer
+  com.sonyericsson.trackid
+  com.sonyericsson.video
+  com.zte.backup.mmi
+
+## C. 老游戏渠道/引擎（anzogame/ninegame/emagsoftware/egame/gameloft） (15)
+  cn.emagsoftware.gamehall
+  cn.emagsoftware.gamehallic.launcher
+  com.anzogame.cf
+  com.anzogame.game
+  com.anzogame.hs
+  com.anzogame.lol
+  com.anzogame.ow
+  com.gameloft.android.ANMP.GloftA6HP
+  com.gameloft.android.ANMP.GloftA8CN
+  com.gameloft.android.ANMP.GloftA8CN.wdj
+  com.gameloft.android.ANMP.GloftA8HM
+  com.gameloft.android.ANMP.GloftAMHM
+  com.gameloft.android.ANMP.GloftDMCN
+  com.gameloft.android.ANMP.GloftM4HM
+  com.gameloft.android.anmp.gloftmbhm
+
+## D. 停服社交与旧服务（人人/开心/饭否/雅虎/MSN/Skype/Twitter旧/微博旧） (41)
+  air.com.tencent.qqfarmios
+  air.com.tencent.qqpasture
+  com.fanfou
+  com.fanfou.app
+  com.icloudoor.bizranking
+  com.kaixin00.activity
+  com.kaixin001.activity
+  com.kaixin001.kaixinbaby
+  com.renren.app
+  com.renren.mimi.android
+  com.renren.mobile.android
+  com.renren.rrquiz
+  com.renrenche.carapp
+  com.skype.rover
+  com.tencent.QQLottery
+  com.tencent.qq
+  com.tencent.qqbus
+  com.tencent.qqcamera
+  com.tencent.qqgame
+  com.tencent.qqgame.qqhlupwvga
+  com.tencent.qqgame.xq
+  com.tencent.qqlite
+  com.tencent.qqlive
+  com.tencent.qqlivebroadcast
+  com.tencent.qqmusic
+  com.tencent.qqmusiclocalplayer
+  com.tencent.qqmusiclocalplayer.app.activity.AppStarterActivity
+  com.tencent.qqphonebook
+  com.tencent.qqpim
+  com.tencent.qqpimsecure
+  com.tencent.qqpimsecureicon
+  com.tencent.qqpinyin
+  com.tencent.qqsports
+  com.twitter.android
+  com.yahoo.mobile.client.android.atom
+  com.yahoo.mobile.client.android.ecauction
+  com.yahoo.mobile.client.android.flickr
+  com.yahoo.mobile.client.android.im
+  com.yahoo.mobile.client.android.mail
+  com.yahoo.mobile.client.android.screen
+  com.yahoo.mobile.client.android.weather
+
+## E. 其他厂商旧系统组件（华为/小米/魅族/锤子/三星/索尼/联想，本机均未安装） (172)
+  com.huawei.KoBackup
+  com.huawei.accountagent
+  com.huawei.android.FMRadio
+  com.huawei.android.findmyphone
+  com.huawei.android.hwouc
+  com.huawei.android.remotecontroller
+  com.huawei.android.thememanager
+  com.huawei.android.tips
+  com.huawei.android.totemweather
+  com.huawei.android.totemweatherapp
+  com.huawei.android.wfdft
+  com.huawei.appmarket
+  com.huawei.appmarket.vr
+  com.huawei.ar.measure
+  com.huawei.betaclub
+  com.huawei.bone
+  com.huawei.browser
+  com.huawei.calculator
+  com.huawei.calendar
+  com.huawei.camera
+  com.huawei.cloud
+  com.huawei.compass
+  com.huawei.contacts
+  com.huawei.deskclock
+  com.huawei.dsm.mail
+  com.huawei.educenter
+  com.huawei.email
+  com.huawei.fans
+  com.huawei.filemanager
+  com.huawei.gamebox
+  com.huawei.gamebox.global
+  com.huawei.gamecenter
+  com.huawei.health
+  com.huawei.hidisk
+  com.huawei.himovie
+  com.huawei.himovie.overseas
+  com.huawei.himovieplayer
+  com.huawei.hiskytone
+  com.huawei.hnreader
+  com.huawei.honorclub.android
+  com.huawei.hwireader
+  com.huawei.hwmarket.vr
+  com.huawei.hwonekeylock
+  com.huawei.hwread.al
+  com.huawei.hwread.dznew
+  com.huawei.lives
+  com.huawei.meetime
+  com.huawei.mirror
+  com.huawei.music
+  com.huawei.mw
+  com.huawei.mycenter
+  com.huawei.notepad
+  com.huawei.ohos.inputmethod
+  com.huawei.phoneservice
+  com.huawei.photos
+  com.huawei.smarthome
+  com.huawei.soundrecorder
+  com.huawei.stylus.mpenzone
+  com.huawei.systemmanager
+  com.huawei.systemmanagerActivity
+  com.huawei.thermometer
+  com.huawei.tipsove
+  com.huawei.vassistant
+  com.huawei.wallet
+  com.huawei.welinknow
+  com.lenovo.leos.cloud.sync
+  com.meizu.backup
+  com.meizu.beautify
+  com.meizu.compaign
+  com.meizu.customizecenter
+  com.meizu.filemanager
+  com.meizu.flyme.calculator
+  com.meizu.flyme.find
+  com.meizu.flyme.flymebbs
+  com.meizu.flyme.gamecenter
+  com.meizu.flyme.launcher
+  com.meizu.flyme.scanner
+  com.meizu.flyme.toolbox
+  com.meizu.flyme.update
+  com.meizu.flyme.wallet
+  com.meizu.flyme.weather
+  com.meizu.lifekit
+  com.meizu.mcare
+  com.meizu.media.camera
+  com.meizu.media.gallery
+  com.meizu.media.life
+  com.meizu.media.music
+  com.meizu.media.painter
+  com.meizu.media.reader
+  com.meizu.media.video
+  com.meizu.mstore
+  com.meizu.mzbbs
+  com.meizu.net.map
+  com.meizu.notepaper
+  com.meizu.notes
+  com.meizu.safe
+  com.meizu.voiceassistant
+  com.miui.antispam
+  com.miui.backup
+  com.miui.backup.transfer
+  com.miui.barcodescanner
+  com.miui.cleanmaster
+  com.miui.cloudappbackup
+  com.miui.cloudappbackup.provider.CloudAppBackupProvider
+  com.miui.cloudbackup
+  com.miui.cloudservice
+  com.miui.cloudservice.storage
+  com.miui.contentcatcher
+  com.miui.enbbs
+  com.miui.fm
+  com.miui.fmradio
+  com.miui.fmservice
+  com.miui.guardprovider
+  com.miui.home.toggle_bg
+  com.miui.huanji
+  com.miui.hybrid
+  com.miui.luckymoney
+  com.miui.miservice
+  com.miui.miuibbs
+  com.miui.newhome
+  com.miui.newmidrive
+  com.miui.notes
+  com.miui.notification
+  com.miui.personalassistant
+  com.miui.player
+  com.miui.powerkeeper
+  com.miui.screenrecorder
+  com.miui.securitinputmethod
+  com.miui.securitycenter
+  com.miui.securitycenter.Main
+  com.miui.securitycenter.MainActivity
+  com.miui.securitycore
+  com.miui.securityinputmethod
+  com.miui.supermarket
+  com.miui.sync
+  com.miui.touchassistant
+  com.miui.transfer
+  com.miui.tsmclient
+  com.miui.userbook
+  com.miui.userguide
+  com.miui.video
+  com.miui.videoplayer
+  com.miui.voiceassist
+  com.miui.voicetrigger
+  com.miui.whitenoise
+  com.miui.yellowpage
+  com.samsung.android.app.memo
+  com.samsung.android.app.watchmanager
+  com.samsung.android.email.ui
+  com.samsung.android.video
+  com.samsung.mdl.radio
+  com.samsung.swift.app.kiesair
+  com.sec.android.app
+  com.sec.android.app.camera
+  com.sec.android.app.clockpackage
+  com.sec.android.app.myfiles
+  com.sec.android.app.popupcalculator
+  com.sec.android.app.samsungapps
+  com.sec.android.app.sbrowser
+  com.sec.android.app.shealth
+  com.sec.android.app.voicenote
+  com.sec.android.gallery3d
+  com.smartisan.bbs
+  com.smartisan.clock
+  com.smartisan.drivingmode
+  com.smartisan.email
+  com.smartisan.mover
+  com.smartisan.notes
+  com.smartisan.reader
+  com.smartisan.smarthome
+  com.smartisan.smartisanstore
+  com.smartisan.wirelesscharging
+
+## F. 零风险重复条目（同一 drawable 被大小写不同包名重复映射，15 条）
+  ComponentInfo{cn.pocdoc.BurnFat/} -> cn_pocdoc_burnfat
+  ComponentInfo{cn.pocdoc.burnfat/} -> cn_pocdoc_burnfat
+  ComponentInfo{cn.tagux.wood.joints/} -> cn_tagux_wood_joints
+  ComponentInfo{cn.tagux.wood_joints/} -> cn_tagux_wood_joints
+  ComponentInfo{com.android.contacts.activities.DialtactsActivity/} -> com_android_contacts_activities_dialtactsactivity
+  ComponentInfo{com.android.contacts/.DialtactsActivityAlias} -> com_android_contacts_activities_dialtactsactivity
+  ComponentInfo{com.bluefir.GrannySeason/} -> com_bluefir_grannyseason
+  ComponentInfo{com.bluefir.grannyseason/} -> com_bluefir_grannyseason
+  ComponentInfo{com.calendar.UI/} -> com_calendar_ui
+  ComponentInfo{com.calendar.ui/} -> com_calendar_ui
+  ComponentInfo{com.fantasmosoft.free.memory.recover/} -> com_fantasmosoft_free_memory_recover
+  ComponentInfo{com.fantasmosoft.free_memory_recover/} -> com_fantasmosoft_free_memory_recover
+  ComponentInfo{com.google.android.apps.photos.home.HomeActivity/} -> com_google_android_apps_photos_home_homeactivity
+  ComponentInfo{com.google.android.apps.photos/.home.HomeActivity} -> com_google_android_apps_photos_home_homeactivity
+  ComponentInfo{com.ipeaksoft.pitDadGame/} -> com_ipeaksoft_pitdadgame
+  ComponentInfo{com.ipeaksoft.pitdadgame/} -> com_ipeaksoft_pitdadgame
+  ComponentInfo{com.shsh.shss.android/} -> com_shsh_shss_android
+  ComponentInfo{com.shsh.shss_android/} -> com_shsh_shss_android
+  ComponentInfo{com.sony.tvsideview.phone/} -> com_sony_tvsideview_phone
+  ComponentInfo{com.sony.tvsideview_phone/} -> com_sony_tvsideview_phone
+  ComponentInfo{com.zeon.Gaaiho.Reader/} -> com_zeon_gaaiho_reader
+  ComponentInfo{com.zeon.gaaiho.reader/} -> com_zeon_gaaiho_reader
+  ComponentInfo{com.zhan.dui.animetaste/} -> com_zhan_dui_animetaste
+  ComponentInfo{com.zhan.dui.evermemo/} -> com_zhan_dui_evermemo
+  ComponentInfo{com.zhan_dui.animetaste/} -> com_zhan_dui_animetaste
+  ComponentInfo{com.zhan_dui.evermemo/} -> com_zhan_dui_evermemo
+  ComponentInfo{jp.naver.SJLINEPANG/} -> jp_naver_sjlinepang
+  ComponentInfo{jp.naver.sjlinepang/} -> jp_naver_sjlinepang
+  ComponentInfo{tool.english.study.tool/} -> tool_english_study_tool
+  ComponentInfo{tool.english_study_tool/} -> tool_english_study_tool

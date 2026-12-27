@@ -1,0 +1,4 @@
+interface:
+  display_name: "MomoIcon 锤子风图标包"
+  short_description: "制作、检查、打包和安装自定义安卓图标包"
+  default_prompt: "第一次使用 MomoIcon。请给我列出可以做的事，让我直接选择。"

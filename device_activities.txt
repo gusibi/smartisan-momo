@@ -1,0 +1,490 @@
+com.oppo.instant.local.service|No activity found
+com.oplus.framework_bluetooth.overlay|No activity found
+com.oplus.pscanvas|No activity found
+com.oplus.atlas|No activity found
+com.coloros.ocs.opencapabilityservice|No activity found
+com.android.server.deviceconfig.resources|No activity found
+com.coloros.backuprestore|com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity
+com.reddit.frontpage|com.reddit.frontpage/launcher.default
+com.oplus.account|No activity found
+com.oplus.aimemory|com.oplus.aimemory/.MainActivity
+com.coloros.calendar|com.coloros.calendar/com.android.calendar.AllInOneActivity
+com.rongcard.eidapi|No activity found
+com.MobileTicket|com.MobileTicket/.ui.activity.WelcomeGuideActivity
+com.qualcomm.qti.cne|No activity found
+com.oplus.ovoicemanager.wakeup|No activity found
+com.os.callservice|No activity found
+com.android.systemui.accessibility.accessibilitymenu|No activity found
+com.niksoftware.snapseed|com.niksoftware.snapseed/com.google.android.apps.snapseed.WelcomeScreenActivity
+com.android.providers.contacts|No activity found
+com.qualcomm.uimremoteserver|No activity found
+com.oplus.systemui.plugins|No activity found
+andes.oplus.documentsreader|andes.oplus.documentsreader/.launcher.activity.MainActivity
+com.oplus.cosa|No activity found
+com.android.companiondevicemanager|No activity found
+com.android.cts.priv.ctsshim|No activity found
+com.android.providers.downloads|No activity found
+com.android.bluetoothmidiservice|No activity found
+com.android.credentialmanager|No activity found
+com.oplus.cota|No activity found
+com.google.android.printservice.recommendation|No activity found
+com.oplus.matrix|No activity found
+com.android.keychain|No activity found
+com.google.android.accessibility.switchaccess|No activity found
+android.frameworkres.overlay.Network|No activity found
+com.szt.pay|com.szt.pay/.SplashActivity
+com.android.shell|No activity found
+com.oplus.lfeh|No activity found
+com.coloros.weather2|com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity
+com.xunmeng.pinduoduo|com.xunmeng.pinduoduo/.ui.activity.MainFrameActivity
+com.heytap.cloud|com.heytap.cloud/.home.ui.CloudLauncherActivity
+com.heytap.health|com.heytap.health/.oobe.LaunchActivity
+com.oplus.cardigitalkey|No activity found
+com.android.bookmarkprovider|No activity found
+com.oplus.themestore|No activity found
+com.android.DeviceAsWebcam|No activity found
+com.google.android.wifi.resources.overlay.target|No activity found
+com.android.sharedstoragebackup|No activity found
+com.oplus.dmp|No activity found
+com.oplus.ttsaccessibilityengine|No activity found
+com.android.providers.media|No activity found
+com.coloros.codebook|No activity found
+com.android.providers.calendar|No activity found
+com.android.incallui|No activity found
+com.android.providers.blockednumber|No activity found
+com.android.statementservice|No activity found
+com.eztoolab.daylogue|com.eztoolab.daylogue/com.longbridge.nsh.DaylogueActivity
+com.android.bluetooth.oplus.overlay|No activity found
+com.android.systemui.overlay.fingerprint.anim.lgsy|No activity found
+com.oplus.nwestimate|No activity found
+cn.bd.dt|cn.bd.dt/io.dcloud.PandoraEntry
+com.android.proxyhandler|No activity found
+com.coloros.phonemanager|com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity
+com.ohvui.cotuong|com.ohvui.cotuong/com.unity3d.player.UnityPlayerGameActivity
+com.android.healthconnect.controller|No activity found
+com.oplus.nas|No activity found
+com.oplus.trafficmonitor|No activity found
+com.android.cellbroadcastreceiver.module|No activity found
+com.qualcomm.location|No activity found
+com.google.android.gm|com.google.android.gm/.ConversationListActivityGmail
+com.qualcomm.qti.gpudrivers.taro.api32|No activity found
+com.oplus.blur|No activity found
+com.android.carrierdefaultapp|No activity found
+com.coloros.activation|No activity found
+com.unionpay.tsmservice|No activity found
+com.nearme.instant.platform|No activity found
+com.android.backupconfirm|No activity found
+com.oplus.healthservice|No activity found
+com.zeku.mms|No activity found
+com.android.mtp|No activity found
+com.oplus.appplatform|No activity found
+com.android.phone.auto_generated_characteristics_rro|No activity found
+com.heytap.accessory|No activity found
+com.android.theme.font.notoserifsource|No activity found
+com.mobiletools.systemhelper|No activity found
+com.oplus.obrain|No activity found
+com.taobao.idlefish|com.taobao.idlefish/com.taobao.fleamarket.home.activity.InitActivity
+com.oplus.linker|No activity found
+com.oplus.ovoicemanager|No activity found
+com.spotify.music|com.spotify.music/.MainActivity
+com.oplus.notificationmanager|No activity found
+uk.co.bbc.learningenglish|uk.co.bbc.learningenglish/com.bbc.bbcle.ui.splash.view.SplashActivity
+com.heytap.pictorial|No activity found
+com.google.android.cellbroadcastservice.overlay|No activity found
+com.commercepro.and|com.commercepro.and/com.commercepro.main.MainActivity
+com.qualcomm.qti.xrcb|No activity found
+com.baidu.input_oppo|No activity found
+com.android.SystemUIResOverlay|No activity found
+com.android.ncm.overlay.common|No activity found
+com.oplus.engineermode|No activity found
+com.coloros.translate|com.coloros.translate/.ui.MainActivity
+com.oppo.ctautoregist|No activity found
+com.oplus.overlay.comms|No activity found
+com.google.android.wifi.resources.overlay.common|No activity found
+com.oplus.sandbox.runtime|No activity found
+com.oplus.ether|No activity found
+com.android.internal.systemui.navbar.gestural|No activity found
+com.oplus.pay|No activity found
+com.android.settings.intelligence|No activity found
+com.qualcomm.timeservice|No activity found
+com.fido.fido2client|No activity found
+com.google.android.wifi.resources.overlay.taro|No activity found
+com.qualcomm.wfd.service|No activity found
+com.google.android.webview|No activity found
+com.kylin.read|com.kylin.read/com.dragon.read.pages.splash.SplashActivity
+com.android.internal.systemui.navbar.threebutton|No activity found
+com.baidu.netdisk|com.baidu.netdisk/.ui.DefaultMainActivity
+com.android.egg|No activity found
+com.coloros.colordirectservice|No activity found
+com.android.carrierconfig.overlay.product.platform|No activity found
+com.android.systemui.overlay.fingerprint.anim.jslz|No activity found
+com.android.wifi.resources.overlay.oplus|No activity found
+com.oplus.contentportal|No activity found
+com.oplus.keyguard.clock.base|No activity found
+com.android.se|No activity found
+com.oplus.nrMode|No activity found
+com.oplus.sau|No activity found
+com.tencent.wetype|com.tencent.wetype/.plugin.hld.reactnative.activity.ImeMainSettingActivity
+aihuishou.aihuishouapp|aihuishou.aihuishouapp/.recycle.activity.intro.SplashActivityKt
+com.oplus.sauhelper|No activity found
+com.android.stk|android/com.android.internal.app.ResolverActivity
+com.oplus.customize.coreapp|No activity found
+com.heytap.music|com.heytap.music/com.allsaints.music.SplashDefaultActivity
+com.android.bips|No activity found
+com.qualcomm.qti.telephonyservice|No activity found
+com.oplus.postmanservice|No activity found
+com.google.android.projection.gearhead|No activity found
+com.coloros.calculator|com.coloros.calculator/com.android.calculator2.Calculator
+com.oplus.safecenter|No activity found
+com.coloros.weather.service|No activity found
+com.coloros.securepay|No activity found
+com.oplus.metis|No activity found
+org.codeaurora.ims|No activity found
+com.coloros.childrenspace|No activity found
+com.fido.uafclient|No activity found
+com.android.devicelockcontroller|No activity found
+com.oplus.bracketspace|No activity found
+android.auto_generated_characteristics_rro|No activity found
+com.android.documentsui|com.android.documentsui/.LauncherActivity
+com.oplus.keyguard.personality.clocks|No activity found
+com.android.health.connect.backuprestore|No activity found
+com.coloros.alarmclock|com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock
+com.coloros.accessibilityassistant|No activity found
+com.oplus.sense.netscore|No activity found
+com.oplus.dfs|No activity found
+com.oplus.wallpapers|No activity found
+com.baidu.BaiduMap|com.baidu.BaiduMap/com.baidu.baidumaps.WelcomeScreen.Alias0
+com.android.providers.downloads.ui|No activity found
+com.android.ons|No activity found
+com.heytap.tas|No activity found
+com.coloros.compass2|com.coloros.compass2/com.coloros.compass.flat.FlatCompass
+com.oplus.eid|No activity found
+com.android.wifi.resources|No activity found
+com.google.android.permissioncontroller.overlay.oplus|No activity found
+com.oplus.appbooster|No activity found
+com.coloros.systemclone|No activity found
+com.android.systemui.overlay.fingerprint.anim.jhsy|No activity found
+com.coloros.translate.engine|No activity found
+com.oplus.beaconlink|No activity found
+app.podcast.cosmos|app.podcast.cosmos/.default
+com.android.simappdialog|No activity found
+com.coloros.securityguard|No activity found
+com.coloros.operationManual|No activity found
+com.oplus.ipemanager|No activity found
+com.android.wallpaper.livepicker|No activity found
+com.android.systemui.overlay.common|No activity found
+com.fido.asm|No activity found
+com.oplus.phonenoareainquire|No activity found
+com.android.sdksandbox|No activity found
+com.oplus.statistics.rom|No activity found
+com.oplus.vip|No activity found
+com.ss.android.ugc.aweme|com.ss.android.ugc.aweme/.splash.SplashActivity
+com.android.internal.display.cutout.emulation.waterfall|No activity found
+com.oplus.audiomonitor|No activity found
+com.dragon.read|com.dragon.read/.pages.splash.SplashActivity
+com.android.connectivity.resources.overlay.oplus|No activity found
+com.apkpure.aegon|com.apkpure.aegon/.main.activity.FirstSeemPageActivity
+com.oplus.smartengine|No activity found
+com.android.traceur|No activity found
+com.momoicon.pack|No activity found
+com.heytap.reader|com.heytap.reader/com.chaozh.iReader.ui.activity.WelcomeActivity
+com.cisco.anyconnect.vpn.android.avf|com.cisco.anyconnect.vpn.android.avf/com.cisco.anyconnect.ui.PrimaryActivity
+com.oplus.audio.effectcenter|No activity found
+com.oppo.community|com.oppo.community/com.oppo.store.OFestivalLauncherActivity
+com.oplus.screenrecorder|No activity found
+com.oplus.vdc|No activity found
+com.android.location.fused|No activity found
+com.android.cellbroadcastreceiver|No activity found
+com.oplus.tai.borderpresearch|No activity found
+com.google.android.googlequicksearchbox|com.google.android.googlequicksearchbox/.SearchActivity
+com.coloros.sceneservice|No activity found
+com.eusoft.ting.en|com.eusoft.ting.en/com.eusoft.ting.ui.v2.TabActivityV2
+com.android.settings.overlay.common|No activity found
+com.heytap.mydevices|No activity found
+com.android.ondevicepersonalization.services|No activity found
+com.tencent.mobileqq|com.tencent.mobileqq/.activity.SplashActivity
+com.oplus.battery|No activity found
+com.csair.mbp|com.csair.mbp/.launcher.WelcomeActivity
+vendor.qti.frameworks.utils|No activity found
+com.google.android.configupdater|No activity found
+com.lphtsccft|com.lphtsccft/.zhangle.startup.SplashScreenActivity
+com.ss.android.article.news|com.ss.android.article.news/.activity.MainActivity
+com.oplus.owork|No activity found
+com.qti.qcc|No activity found
+com.android.mms|com.android.mms/.ui.ConversationList
+com.oplus.nfcengineertest|No activity found
+com.google.android.apps.photos|com.google.android.apps.photos/.home.HomeActivity
+com.coloros.findmyphone|No activity found
+android.frameworkres.overlay|No activity found
+com.finshell.wallet|com.finshell.wallet/com.nearme.wallet.SplashActivity
+com.oplus.gpudrivers.sm8450.api31|No activity found
+com.oppo.store|com.oppo.store/.OFestivalLauncherActivity
+com.oplus.owkservice|No activity found
+com.qualcomm.qti.workloadclassifier|No activity found
+com.android.internal.display.cutout.emulation.corner|No activity found
+com.google.android.gms|No activity found
+com.android.packageinstaller|No activity found
+com.nearme.gamecenter|com.nearme.gamecenter/.ui.activity.SplashActivity
+com.oplus.subsys|No activity found
+com.dianping.v1|com.dianping.v1/.NovaMainActivity
+com.lianjia.beike|com.lianjia.beike/com.lianjia.activity.MainActivity
+com.android.printspooler|No activity found
+us.nobarriers.elsa|us.nobarriers.elsa/.MainActivity
+com.oplus.ocar|No activity found
+com.android.oemextensions|No activity found
+com.heytap.speechassist|com.heytap.speechassist/.launcher.SpeechAssistMainActivity
+com.heytap.yoli|com.heytap.yoli/.icon_org
+com.android.microdroid.empty_payload|No activity found
+com.oneplus.brickmode|com.oneplus.brickmode/.activity.HomeActivity
+com.tencent.soter.soterserver|No activity found
+com.android.providers.telephony.auto_generated_characteristics_rro|No activity found
+com.google.android.overlay.gmsconfig.nosafetycenter|No activity found
+com.android.systemui.overlay.fingerprint.anim.xklc|No activity found
+com.android.externalstorage|No activity found
+vendor.qti.imsdatachannel|No activity found
+com.android.server.telecom|No activity found
+com.android.carrierconfig.oplus.overlay|No activity found
+com.oplus.mediacontroller|No activity found
+com.android.companiondevicemanager.auto_generated_characteristics_rro|No activity found
+com.oplus.virtualcomm|No activity found
+com.sdu.didi.psnger|com.sdu.didi.psnger/com.didi.sdk.app.launch.splash.SplashActivity
+com.coloros.karaoke|No activity found
+com.android.modulemetadata|No activity found
+com.android.connectivity.resources|No activity found
+com.oplus.pantanal.ums|No activity found
+com.oplus.omoji|No activity found
+com.android.calllogbackup|No activity found
+com.qualcomm.atfwd|No activity found
+com.netease.yyslscn|com.netease.yyslscn/com.netease.ntunisdk.external.protocol.ProtocolLauncher
+com.alicloud.databox|com.alicloud.databox/.launcher.splash.SplashActivity
+com.oplus.logkit|No activity found
+com.android.dreams.basic|No activity found
+com.google.android.calendar|com.google.android.calendar/com.android.calendar.AllInOneActivity
+com.android.launcher|No activity found
+com.android.mms.service|No activity found
+com.gms.android.ncm.overlay.common|No activity found
+com.android.networkstack|No activity found
+oplus|No activity found
+com.android.networkstack.tethering|No activity found
+com.android.systemui.overlay.fingerprint.anim.ccyh|No activity found
+com.oplus.aiunit|No activity found
+com.coloros.filemanager|com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity
+com.seagroup.seatalk|com.seagroup.seatalk/com.garena.seatalk.ui.STRedirectActivity
+com.oplus.stdsp|No activity found
+com.heytap.quicksearchbox|No activity found
+com.qualcomm.qti.devicestatisticsservice|No activity found
+com.android.virtualmachine.res|No activity found
+com.netease.uuremote|com.netease.uuremote/com.remote.app.ui.activity.LaunchActivity
+com.heytap.market|com.heytap.market/.activity.MainActivity
+com.oplus.eyeprotect|No activity found
+com.oplus.acc.gac|No activity found
+com.jingdong.app.mall|com.jingdong.app.mall/.MainFrameActivity
+com.android.inputdevices|No activity found
+com.oplus.bttestmode|No activity found
+com.oplus.voice.crs|No activity found
+com.heytap.openid|No activity found
+com.oplus.securitykeyboard|No activity found
+com.qti.dpmserviceapp|No activity found
+com.google.android.onetimeinitializer|No activity found
+com.oplus.framework.network.drs|No activity found
+com.android.apps.tag|No activity found
+com.android.wifi.resources.overlay.taro|No activity found
+com.oplus.engineernetwork|No activity found
+com.opos.ads|No activity found
+com.google.android.cellbroadcastreceiver.overlay|No activity found
+com.xiaomi.smarthome|com.xiaomi.smarthome/.SmartHomeMainActivity
+com.deepseek.chat|com.deepseek.chat/.MainActivity
+com.android.systemui.overlay.fingerprint.anim.nlgs|No activity found
+com.android.cellbroadcastreceiver.overlay.common|No activity found
+com.oplus.uiengine|No activity found
+com.oplus.ota|No activity found
+com.android.safetycenter.resources|No activity found
+com.android.managedprovisioning|No activity found
+com.oplus.motionsense|No activity found
+com.oplus.appdetail|No activity found
+aon.frameworkres.overlay.display.product|No activity found
+com.microsoftsdk.crossdeviceservicebroker|No activity found
+com.oplus.android.launcher.overlay.foldscreen|No activity found
+com.oplus.plugin|No activity found
+com.android.nfc|No activity found
+com.oplus.member|com.oplus.member/com.oppo.usercenter.vip.UCVIPMainActivity
+com.android.carrierconfig.overlay.common|No activity found
+com.android.cellbroadcastservice|No activity found
+com.google.android.gsf|No activity found
+com.coloros.digitalwellbeing|com.coloros.digitalwellbeing/com.coloros.minorsmode.ui.LauncherActivity
+com.android.appsearch.apk|No activity found
+com.oplus.deepthinker|No activity found
+com.eg.android.AlipayGphone|com.eg.android.AlipayGphone/.AlipayLogin
+com.heytap.htms|No activity found
+com.oplus.crashbox|No activity found
+com.heytap.colorfulengine|No activity found
+com.android.internal.display.cutout.emulation.double|No activity found
+com.oplus.onetrace|No activity found
+com.luna.music|com.luna.music/com.luna.biz.main.main.MainActivity
+com.android.server.telecom.overlay.common|No activity found
+com.oplus.aiwriter|No activity found
+com.wapi.wapicertmanage|No activity found
+com.qualcomm.qti.xrvd.service|No activity found
+com.oplus.gesture|No activity found
+com.ted.number|No activity found
+com.ss.android.auto|com.ss.android.auto/.policy.AutoPrivacyActivity
+com.oplus.athena|No activity found
+com.taobao.taobao|com.taobao.taobao/com.taobao.tao.welcome.Welcome
+com.oplus.location|No activity found
+com.coloros.shortcuts|com.coloros.shortcuts/.ui.MainActivity
+com.android.systemui|No activity found
+com.google.ar.core|No activity found
+com.coloros.mapcom.frame|No activity found
+com.android.role.notes.enabled|No activity found
+com.google.android.apps.translate|com.google.android.apps.translate/.TranslateActivity
+com.qti.dcf|No activity found
+com.quark.browser|com.quark.browser/com.ucpro.MainActivity
+com.xingin.xhs|com.xingin.xhs/.index.v2.IndexActivityV2
+com.oneplus.card|com.oneplus.card/.entity.activity.CardlistActivity
+com.oplus.colorx|No activity found
+com.oplus.locationproxy|No activity found
+com.android.avatarpicker|No activity found
+oplus.frameworkres.overlay.display.product|No activity found
+com.android.systemui.overlay.fingerprint.anim.tyjw|No activity found
+com.oplus.melody|No activity found
+com.heytap.themestore|com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity
+com.coloros.note|com.coloros.note/com.nearme.note.main.MainActivity
+com.android.wallpaperbackup|No activity found
+com.mcdonalds.gma.cn|com.mcdonalds.gma.cn/.activity.LaunchActivity
+com.google.android.networkstack.overlay|No activity found
+com.android.localtransport|No activity found
+android|No activity found
+com.oplus.aiwidgets|No activity found
+com.android.rkpdapp|No activity found
+com.android.permissioncontroller|No activity found
+com.oplus.networksense|No activity found
+com.oplus.thirdkit|No activity found
+com.oplus.multiapp|No activity found
+com.android.pacprocessor|No activity found
+com.coloros.soundrecorder|com.coloros.soundrecorder/com.soundrecorder.browsefile.BrowseFile
+com.android.providers.media.module|No activity found
+com.redteamobile.roaming|com.redteamobile.roaming/.MainActivity
+com.tencent.mm|com.tencent.mm/.ui.LauncherUI
+com.oplus.vulkanLayer|No activity found
+v.android.frameworkres.overlay.display.product|No activity found
+com.oplus.sense.netprediction|No activity found
+com.oplus.securitypermission|No activity found
+com.oplus.wirelesssettings|No activity found
+com.oplus.aod|No activity found
+com.android.internal.display.cutout.emulation.hole|No activity found
+com.android.settings|com.android.settings/.Settings
+com.oplus.mediaturbo|No activity found
+com.oplus.nhs|No activity found
+com.android.internal.display.cutout.emulation.tall|No activity found
+com.opera.browser|com.opera.browser/com.opera.Opera
+com.coloros.remoteguardservice|No activity found
+com.android.cameraextensions|No activity found
+com.oplus.cell.map|No activity found
+com.android.carrierconfig|No activity found
+com.amap.ams|No activity found
+oplus.frameworkres.overlay.android.product|No activity found
+com.oplus.exsystemservice|No activity found
+com.aiunit.aon|No activity found
+com.android.federatedcompute.services|No activity found
+com.google.android.ext.shared|No activity found
+com.google.android.apps.bard|com.google.android.apps.bard/.shellapp.BardEntryPointActivity
+com.coloros.floatassistant|No activity found
+com.autonavi.minimap|com.autonavi.minimap/com.autonavi.map.activity.SplashActivity
+com.android.chrome|com.android.chrome/com.google.android.apps.chrome.Main
+com.qualcomm.qcrilmsgtunnel|No activity found
+android.overlay.common|No activity found
+com.v2ray.ang|com.v2ray.ang/.ui.MainActivity
+com.douban.frodo|com.douban.frodo/.activity.SplashActivity
+com.android.compos.payload|No activity found
+com.android.musicfx|No activity found
+com.oplus.olc|No activity found
+com.android.internal.systemui.navbar.transparent|No activity found
+com.coloros.ocrscanner|No activity found
+com.android.adservices.api|No activity found
+com.coloros.smartlock|No activity found
+com.coloros.smartsidebar|No activity found
+com.zxunity.android.yzyx|com.zxunity.android.yzyx/.ui.main.MainActivity
+com.google.android.marvin.talkback|No activity found
+vendor.qti.hardware.cacert.server|No activity found
+com.jmgo.funcontrol|com.jmgo.funcontrol/.activity.ui.GuidePageActivity
+vendor.qti.data.ntnsatapp|No activity found
+com.oplus.screenshot|No activity found
+com.android.intentresolver|No activity found
+com.heytap.opluscarlink|No activity found
+com.coloros.oshare|No activity found
+com.oplus.tai.wifiqoe|No activity found
+com.microsoft.appmanager|No activity found
+com.android.certinstaller|No activity found
+com.oplus.appsense|No activity found
+android.ext.services|No activity found
+com.qualcomm.uimremoteclient|No activity found
+com.oplus.ndsf|No activity found
+com.oplus.wifibackuprestore|No activity found
+com.android.wifi.dialog|No activity found
+com.android.captiveportallogin|No activity found
+com.coloros.video|No activity found
+com.coloros.gallery3d|com.coloros.gallery3d/.app.MainActivity
+com.coloros.lockassistant|No activity found
+com.qualcomm.qti.powersavemode|No activity found
+com.oplus.encryption|No activity found
+com.oplus.blacklistapp|No activity found
+com.android.providers.telephony|No activity found
+com.oplus.nearcomm|No activity found
+android.frameworkres.overlay.android.product|No activity found
+com.android.providers.settings|No activity found
+vendor.qti.iwlan|No activity found
+com.android.phone|No activity found
+com.tencent.weread|com.tencent.weread/.LauncherActivity
+com.oplus.powermonitor|No activity found
+com.bytedance.android.doubaoime|com.bytedance.android.doubaoime/.activity.LauncherActivity
+com.oplus.keyguard.style.widgets|No activity found
+com.jd.app.reader|com.jd.app.reader/com.jingdong.app.reader.logo.JdLogoActivity
+com.android.contacts|android/com.android.internal.app.ResolverActivity
+com.android.systemui.overlay.fingerprint.anim.none2|No activity found
+com.oplus.engineercamera|No activity found
+com.android.vpndialogs|No activity found
+com.android.uwb.resources|No activity found
+com.heytap.browser|com.heytap.browser/com.android.browser.BrowserActivity
+com.android.photopicker|No activity found
+com.android.wifi.resources.overlay.common|No activity found
+com.android.phone.overlay.common|No activity found
+com.coloros.assistantscreen|No activity found
+com.eusoft.eudic|com.eusoft.eudic/com.eusoft.dict.activity.SplashActivity
+com.android.htmlviewer|No activity found
+com.heytap.mcs|No activity found
+com.android.vending|com.android.vending/.AssetBrowserActivity
+com.coloros.familyguard|com.coloros.familyguard/.FakeActivity
+com.oplus.cellularqoe|No activity found
+com.android.safetycenter.styles.overlay|No activity found
+com.oplus.cast|No activity found
+com.coloros.sharescreen|No activity found
+android.overlay.target|No activity found
+com.nowcasting.activity|com.nowcasting.activity/.SplashActivity
+com.microsoft.deviceintegrationservice|No activity found
+com.android.providers.userdictionary|No activity found
+com.android.providers.contactkeys|No activity found
+com.google.android.overlay.gmsconfig.common|No activity found
+com.android.cts.ctsshim|No activity found
+com.android.bluetooth|No activity found
+com.oplus.virtualcomm2|No activity found
+com.oplus.camera|com.oplus.camera/.Camera
+com.duckduckgo.mobile.android|com.duckduckgo.mobile.android/com.duckduckgo.app.launch.Launcher
+com.android.storagemanager|No activity found
+com.oplus.tips|com.oplus.tips/.activity.MainActivity
+com.oplus.viewtalk|No activity found
+com.coloros.bootreg|No activity found
+com.oplus.uxdesign|No activity found
+com.ss.android.lark|com.ss.android.lark/.main.app.MainActivity
+com.dongqiudi.news|com.dongqiudi.news/.BaseSplashActivity
+com.android.wifi.resources.overlay.target|No activity found
+ctrip.android.view|ctrip.android.view/ctrip.business.splash.CtripSplashActivity
+com.oplus.qualityprotect|No activity found
+com.android.dynsystem|No activity found
+com.oplus.travelengine|No activity found
+com.oplus.upgradeguide|No activity found
+com.oplus.romupdate|No activity found
+com.oplus.sos|No activity found
+com.oplus.apprecover|No activity found
+com.android.hotspot2.osulogin|No activity found
+com.oplus.games|No activity found
+com.google.android.youtube|com.google.android.youtube/.app.honeycomb.Shell$HomeActivity

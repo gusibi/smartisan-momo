@@ -1,0 +1,10 @@
+.build/
+__pycache__/
+*.pyc
+.DS_Store
+.workbuddy/
+assets/*.jks
+assets/*.keystore
+assets/*.password
+SOSicon/
+dist/
