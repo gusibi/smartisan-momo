@@ -1,5 +1,7 @@
 # MomoIcon
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 用手机里应用的原标，制作并打包一套「锤子风」Android 图标包；整套流程也沉淀成了一个可复用的 Skill。
 
 - 4002 张锤子风基础图标（`SOSicon/`，来源见[素材来源与版权](#素材来源与版权)）
@@ -104,6 +106,11 @@ python3 scripts/device_audit.py --serial <设备标识> install --apk dist/MomoI
 - 本项目仅用于个人学习与适配扩展。**公开仓库中如需分发 `SOSicon/` 或包含这些图标的 APK，请先确认授权**；如未获授权，建议将 `SOSicon/` 及预构建的 `dist/*.apk` 加入 `.gitignore`，仅保留脚本、配置与自有素材。
 - `assets/custom_icons/` 中的自定义图标基于各自应用的原标制作，商标与图形版权归相应权利人所有；分享和再分发时请只使用有授权的素材。
 
-## 免责声明
+## 许可证
 
-本项目不对第三方图标素材主张任何权利，也不提供任何商标授权。若相关素材涉及权益问题，请联系原作者处理；项目自身代码与构建流程可按需要与作者沟通后使用。
+本项目自有代码、脚本、配置与文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)，版权所有 © 2026 gusibi。
+
+- 对非排除方，可自由使用、复制、修改、合并、发布、分发、再授权和出售，需保留版权与许可声明；MITNC-1.1 属于 source-available 许可，不是 OSI 定义的开源许可证，GitHub 会显示为 `Other`。
+- 排除条款及安全港见 `LICENSE` 第 2 节；协议原文与说明见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
+
+`SOSicon/` 的第三方图标与 `assets/custom_icons/` 中基于各应用原标制作的图标**不受本许可证授权**，其权利归原设计师、原作者及相应商标权利人所有；本项目不对第三方素材主张任何权利，也不提供商标授权。详见[素材来源与版权](#素材来源与版权)。
