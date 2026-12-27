@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .workbuddy/
+*.miora
 assets/*.jks
 assets/*.keystore
 assets/*.password
